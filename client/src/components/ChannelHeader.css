@@ -1,0 +1,30 @@
+.channel-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid #e0e0e0;
+  background: #ffffff;
+}
+
+.channel-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.channel-hash {
+  font-size: 20px;
+  color: #666;
+  font-weight: 600;
+}
+
+.channel-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.channel-description {
+  font-size: 14px;
+  color: #999;
+  font-style: italic;
+}
+
